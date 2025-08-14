@@ -1,0 +1,6 @@
+/* Estilos básicos de la aplicación */
+/* Los estilos principales están en index.css con Tailwind CSS */
+
+.app-container {
+  min-height: 100vh;
+}
